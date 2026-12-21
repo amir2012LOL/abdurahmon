@@ -1,0 +1,9 @@
+{
+  "name": "tactical-box-3-minecraft",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Tactical Box 3.0: Minecraft Edition 3D FPS ready for GitHub Pages",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
